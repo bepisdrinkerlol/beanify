@@ -360,12 +360,8 @@ int main(int argc, char *argv[]) {
     return -1;
   }
 
-  char *test_video_path = g_build_filename("file:///", save_location, "idiots_of_gmod.webm", NULL);
-
   /* Set the URI to play */
-  g_object_set (data.playbin, "uri", test_video_path, NULL);
-
-  free(test_video_path);
+  g_object_set (data.playbin, "uri", "https://gstreamer.freedesktop.org/data/media/sintel_trailer-480p.webm", NULL);
   
   /* Set the video-sink  */
   g_object_set (data.playbin, "video-sink", videosink, NULL);
